@@ -50,5 +50,31 @@
 | 7  | Email Campaigns | Marketing |
 
 ## Queries - Aggregation across tables
+### Students enrolled in morethan one course
+| name            | enrollment_count |
+| --------------- | ---------------- |
+| Lucia Fernandes | 3                |
+| Yuki Nakamura   | 2                |
+| Marco Rossi     | 2                |
+| Pierre Dubois   | 2                |
+| Klaus Weber     | 2                |
+| Priya Sharma    | 2                |
+| Emily Watson    | 3                |
+### Calculate total revenue from monthly_fee from courses
+| category    | total_revenue |
+| ----------- | ------------- |
+| Marketing   | 59.98         |
+| Programming | 409.93        |
+| Design      | 169.96        |
+| Data        | 179.97        |
+
+### List of instructor with their courses and students enrolled
+| instructor_name    | total_students_enrolled |
+| ------------------ | ----------------------- |
+| Carlos Vega        | 5                       |
+| Pending assignment | 2                       |
+| Lucia Prades       | 2                       |
+| Marta López        | 7                       |
+
 
 ## Queries - Data Integrity

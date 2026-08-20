@@ -51,4 +51,30 @@ LEFT JOIN enrollments e ON c.id = e.course_id
 WHERE e.id IS NULL;
 
 ## Queries - Aggregation across tables
+### Students enrolled in morethan one cours
+SELECT 
+    s.name,
+    COUNT(e.id) AS enrollment_count
+FROM students s
+INNER JOIN enrollments e ON s.id = e.student_id
+GROUP BY s.id, s.name
+HAVING COUNT(e.id) > 1;
+
+### Calculate total revenue from monthly_fee from courses
+SELECT 
+    c.category,
+    SUM(c.monthly_fee) AS total_revenue
+FROM enrollments e
+INNER JOIN courses c ON e.course_id = c.id
+GROUP BY c.category;
+
+### List of instructor with their courses and students enrolled
+SELECT 
+    c.instructor_name,
+    COUNT(e.student_id) AS total_students_enrolled
+FROM courses c
+LEFT JOIN enrollments e ON c.id = e.course_id
+GROUP BY c.instructor_name;
+
+
 ## Queries - Data Integrity
