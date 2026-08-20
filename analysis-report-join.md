@@ -78,3 +78,8 @@
 
 
 ## Queries - Data Integrity
+### Enrollments where student_id doesnot match existing student
+Success. No rows returned
+
+### Enrollments where course_id doesnot match existing course
+Success. No rows returned

@@ -78,3 +78,14 @@ GROUP BY c.instructor_name;
 
 
 ## Queries - Data Integrity
+### Enrollments where student_id doesnot match existing student
+SELECT e.*
+FROM enrollments e
+LEFT JOIN students s ON e.student_id = s.id
+WHERE s.id IS NULL;
+
+### Enrollments where course_id doesnot match existing course
+SELECT e.*
+FROM enrollments e
+LEFT JOIN courses c ON e.course_id = c.id
+WHERE c.id IS NULL;
