@@ -32,6 +32,23 @@ ORDER BY average_completion DESC;
 
 
 ## Queries - LEFT JOIN
+### Students registered but not enrolled
+SELECT 
+    s.id,
+    s.name,
+    s.email
+FROM students s
+LEFT JOIN enrollments e ON s.id = e.student_id
+WHERE e.id IS NULL;
+
+### Courses on catalog with no enrollment and sign up
+SELECT 
+    c.id,
+    c.title,
+    c.category
+FROM courses c
+LEFT JOIN enrollments e ON c.id = e.course_id
+WHERE e.id IS NULL;
 
 ## Queries - Aggregation across tables
 ## Queries - Data Integrity

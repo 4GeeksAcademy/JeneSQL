@@ -39,6 +39,15 @@
 | Pending assignment | 0.00000000000000000000 |
 
 ## Queries - LEFT JOIN
+### Students registered but not enrolled
+| id | name          | email                              |
+| -- | ------------- | ---------------------------------- |
+| 8  | Giulia Romano | giulia.romano@student.edutrack.com |
+
+### Courses on catalog with no enrollment and sign up
+| id | title           | category  |
+| -- | --------------- | --------- |
+| 7  | Email Campaigns | Marketing |
 
 ## Queries - Aggregation across tables
 
